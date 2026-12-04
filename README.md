@@ -139,6 +139,7 @@ For ML projects, **Statista** is useful if we are working on:
 * **🔴 Pandas Fundamentals – 20 Multiple-Choice Questions:** <https://bit.ly/4z4EUVf>
 * **🔴 Test on Machine Learning – 10 Multiple-Choice Questions:**	<https://bit.ly/2ZJeb1z->
 * **🔴 Test on Correlation and Regression – 10 MCQs:** <https://bit.ly/3P2ps66->
+* **🔴 Test on ANN, CNN and RNN - 12 MCQs:** <https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=zhRh_wRp9EODohHqQ9WLg5dkk0AbVkBOlfUWVfgchXRUQTVTTjhINUwyMENYWEMzQTQ0VEhXRkJKWi4u>
 
 <hr>
 
