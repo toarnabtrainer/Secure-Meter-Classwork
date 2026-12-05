@@ -61,7 +61,7 @@ Repository containing session and tutorial resources for Machine and Deep Learni
 **☑️ Streamlit Playground:** <https://streamlit.io/playground> <br>
 **☑️ Markown Cheat Sheet:** <https://www.markdownguide.org/cheat-sheet/> <br>
 **☑️ Lots of Books on Data Science, Machine Learning, Deep Learning, Python and R:** <https://github.com/linux08/machine-learning-books/blob/master/Fundamentals%20of%20Machine%20Learning%20for%20Predictive%20Data%20Analytics%202015.pdf> <br>
-**☑️ ML & DL Tutorial Link:** <https://www.3blue1brown.com/>
+**☑️ ML & DL Tutorial Link:** <https://www.3blue1brown.com/> <br>
 **☑️ ML & DL YouTube Tutorial Link:** <https://www.youtube.com/c/3blue1brown>
 
 
